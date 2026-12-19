@@ -2,7 +2,7 @@
 
 Shared GitHub Actions for avunu repositories: reusable workflows and composite actions that are not tied to any one product.
 
-Each copied item was taken from python-devops-nix at `cb0774e`, from its `.github` directory. Two kinds of line changed. References to the items that moved here now name `Avunu/gitops`. And the two reusable workflows pin their actions by version tag instead of commit SHA, because `gh actions-lock` requires tags and rejects bare SHAs in the workflows it checks; `actions.lock` pins those tags to the same commits.
+Each copied item was taken from nix-devops at `cb0774e`, from its `.github` directory. Two kinds of line changed. References to the items that moved here now name `Avunu/gitops`. And the two reusable workflows pin their actions by version tag instead of commit SHA, because `gh actions-lock` requires tags and rejects bare SHAs in the workflows it checks; `actions.lock` pins those tags to the same commits.
 
 ## Layout
 
@@ -43,14 +43,14 @@ The calling repository locks its workflows with [gh-actions-lock](https://github
 
 An item belongs here when it is generic CI plumbing that any avunu repository can run. That means it:
 
-- does not install, run or depend on the python-devops-nix standards engine (standards-core, standards_core, lib/checks, convention checks, standards profiles), and
-- does not exist only to build, release, document or self-test python-devops-nix.
+- does not install, run or depend on the nix-devops standards engine (standards-core, standards_core, lib/checks, convention checks, standards profiles), and
+- does not exist only to build, release, document or self-test nix-devops.
 
-Standards, conventions, python-devops-nix's own gates, release, docs and self-test workflows, and the `standards-*` composite actions stay in python-devops-nix.
+Standards, conventions, nix-devops's own gates, release, docs and self-test workflows, and the `standards-*` composite actions stay in nix-devops.
 
-## python-devops-nix
+## nix-devops
 
-python-devops-nix keeps its copies of the items above until its callers repoint to this repository. Until then the two sets are maintained separately, and a fix to one is not applied to the other automatically.
+nix-devops keeps its copies of the items above until its callers repoint to this repository. Until then the two sets are maintained separately, and a fix to one is not applied to the other automatically.
 
 ## License
 
